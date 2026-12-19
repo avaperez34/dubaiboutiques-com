@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141012"/>
+      <stop offset="100%" stop-color="#28181F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="44" width="1112" height="542" rx="18" fill="none" stroke="#D8A89A" stroke-opacity=".42" stroke-width="2"/>
+  <text x="96" y="168" font-family="Arial,sans-serif" font-size="24" letter-spacing="6" fill="#D8A89A">INFINITLE NETWORK · DUBAI</text>
+  <text x="96" y="295" font-family="Georgia,serif" font-size="78" fill="#FFFDFB">DubaiBoutiques.com</text>
+  <text x="96" y="370" font-family="Arial,sans-serif" font-size="32" fill="#F1DDD5">Curated independent &amp; designer boutiques across Dubai</text>
+  <text x="96" y="438" font-family="Arial,sans-serif" font-size="24" fill="#C9B7B2">Fashion · Jewelry &amp; Watches · Concept Stores · Perfume &amp; Oud · Modest &amp; Abaya</text>
+  <text x="96" y="534" font-family="Arial,sans-serif" font-size="20" fill="#D8A89A">Independent sourced directory · English &amp; Arabic</text>
+</svg>

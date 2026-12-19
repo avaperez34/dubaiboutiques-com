@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Analytics opt-out — DubaiBoutiques.com</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main class="section"><div class="container prose">
+  <h1>Analytics opt-out</h1>
+  <p id="status">Checking browser preference…</p>
+  <p><button class="inf-contact-btn" id="toggle" type="button">Toggle opt-out</button></p>
+  <p><a href="../">Back to DubaiBoutiques.com</a></p>
+</div></main>
+<script>
+(function(){
+  var k = 'infinitle_notrack';
+  var mid = 'G-Z1E1BV9VZQ';
+  var st = document.getElementById('status');
+  var btn = document.getElementById('toggle');
+  function render(){
+    var off = localStorage.getItem(k) === '1';
+    window['ga-disable-' + mid] = off;
+    st.textContent = off ? 'Analytics tracking is disabled on this browser.' : 'Analytics tracking is currently enabled on this browser.';
+    btn.textContent = off ? 'Re-enable analytics on this browser' : 'Disable analytics on this browser';
+  }
+  btn.addEventListener('click', function(){
+    if (localStorage.getItem(k) === '1') localStorage.removeItem(k);
+    else localStorage.setItem(k, '1');
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
