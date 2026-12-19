@@ -23,6 +23,7 @@ CHAIN: list[tuple[str, str, str]] = [
     ("oldmoney", "oldmoney.ae", "G-QF619SSSG2"),
     ("elites", "elites.ae", "G-P8CGZLLN0H"),
     ("dubaimesh", "dubaimesh.com", "G-V1HTQFHFTM"),
+    ("dubaiboutiques", "dubaiboutiques.com", "G-Z1E1BV9VZQ"),
     ("polybeing", "polybeing.com", "G-0CMFBC0167"),
 ]
 HOST_TO_SITE = {host: (sid, mid) for sid, host, mid in CHAIN}
